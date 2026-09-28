@@ -574,6 +574,8 @@ class WaveformModes(WaveformMixin, TimeSeries):
         Rsquared, Rz, Rplus, Rminus,
     )
 
+    from spherical.modes.utilities import truncate_ell
+
     @property
     def eth(self):
         """Spin-raising derivative operator defined by Newman-Penrose
